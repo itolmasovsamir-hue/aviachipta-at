@@ -9,3 +9,7 @@ tickets = []
 
 if __name__ == "__main__":
     print(f"Aviachipta AT ishga tushdi. Bagaj limiti: {BAGGAGE_LIMIT} kg")
+
+def show_flights():
+    for f in flights:
+        print(f"ID: {f['id']} | {f['route']} | Narx: {f['price']} so'm | Joy: {f['seats']}")
