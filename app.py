@@ -26,3 +26,13 @@ def buy_ticket(flight_id, passenger):
     print("Joy mavjud emas!")
 
 buy_ticket(1, "Itolmasov Samir")
+
+def refund_ticket(passenger):
+    for t in tickets:
+        if t["passenger"] == passenger:
+            tickets.remove(t)
+            print(f"Chipta qaytarildi: {passenger}")
+            return
+
+# Qaytarish moduli tayyor
+    print("Bunday yo'lovchi nomiga chipta topilmadi!")
