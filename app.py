@@ -33,3 +33,5 @@ def refund_ticket(passenger):
             tickets.remove(t)
             print(f"Chipta qaytarildi: {passenger}")
             return
+
+# Qaytarish moduli tayyor
