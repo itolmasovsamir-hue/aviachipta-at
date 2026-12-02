@@ -15,3 +15,14 @@ def show_flights():
         print(f"ID: {f['id']} | {f['route']} | Narx: {f['price']} so'm | Joy: {f['seats']}")
 
 show_flights()
+
+def buy_ticket(flight_id, passenger):
+    for f in flights:
+        if f["id"] == flight_id and f["seats"] > 0:
+            f["seats"] -= 1
+            tickets.append({"flight_id": flight_id, "passenger": passenger})
+            print(f"Chipta rasmiylashtirildi: {passenger}")
+            return
+    print("Joy mavjud emas!")
+
+buy_ticket(1, "Itolmasov Samir")
