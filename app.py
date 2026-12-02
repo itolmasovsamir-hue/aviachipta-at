@@ -35,3 +35,4 @@ def refund_ticket(passenger):
             return
 
 # Qaytarish moduli tayyor
+    print("Bunday yo'lovchi nomiga chipta topilmadi!")
