@@ -24,3 +24,5 @@ def buy_ticket(flight_id, passenger):
             print(f"Chipta rasmiylashtirildi: {passenger}")
             return
     print("Joy mavjud emas!")
+
+buy_ticket(1, "Itolmasov Samir")
