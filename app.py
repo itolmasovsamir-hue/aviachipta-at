@@ -1,4 +1,4 @@
-BAGGAGE_LIMIT = 40  # kg
+BAGGAGE_LIMIT = 35  # kg
 
 flights = [
     {"id": 1, "route": "Samarqand - Toshkent", "price": 450000, "seats": 10},
