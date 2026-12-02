@@ -13,3 +13,5 @@ if __name__ == "__main__":
 def show_flights():
     for f in flights:
         print(f"ID: {f['id']} | {f['route']} | Narx: {f['price']} so'm | Joy: {f['seats']}")
+
+show_flights()
